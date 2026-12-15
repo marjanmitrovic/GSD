@@ -4,6 +4,12 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Global Sales Dashboard by Prague AI</title>
+    <script>
+      // GitHub Pages serves the source; the existing Render service runs the app and API.
+      if (window.location.hostname === "marjanmitrovic.github.io") {
+        window.location.replace("https://gsd-wo86.onrender.com/");
+      }
+    </script>
     <style>
       /* Prague AI compact branding override */
       .brand-icon {
@@ -34,6 +40,7 @@
   </head>
   <body>
     <div id="root"></div>
+    <noscript><p><a href="https://gsd-wo86.onrender.com/">Open Global Sales Dashboard</a></p></noscript>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
